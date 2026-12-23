@@ -1,0 +1,5 @@
+cache/
+reports/
+*.json
+*.jsonl
+flagged_*.txt
