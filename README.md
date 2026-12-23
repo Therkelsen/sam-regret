@@ -20,6 +20,16 @@ samrewritten-cli --version
 
 If it is not recognized, add the folder containing `samrewritten-cli.exe` (e.g., `C:\Program Files\SamRewritten`) to your User `PATH` and reopen PowerShell.
 
+## Getting Started
+
+Clone the repository and navigate into the folder to run any of the scripts:
+
+```powershell
+cd <wherever-you-keep-your-repos-or-tools>
+git clone https://github.com/therkelsen/sam-regret.git
+cd sam-regret
+```
+
 ## Repository Structure
 
 ```text
